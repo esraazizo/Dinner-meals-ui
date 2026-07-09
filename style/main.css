@@ -1,0 +1,167 @@
+body {
+  font-family:
+    ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  background-color: #fffbeb;
+}
+:root,
+:host {
+  --color-red-50: oklch(97.1% 0.013 17.38);
+  --color-red-100: oklch(93.6% 0.032 17.717);
+  --color-red-500: oklch(63.7% 0.237 25.331);
+  --color-red-600: oklch(57.7% 0.245 27.325);
+  --color-red-800: oklch(44.4% 0.177 26.899);
+  --color-orange-50: oklch(98% 0.016 73.684);
+  --color-orange-100: oklch(95.4% 0.038 75.164);
+  --color-orange-200: oklch(90.1% 0.076 70.697);
+  --color-orange-300: oklch(83.7% 0.128 66.29);
+  --color-orange-500: oklch(70.5% 0.213 47.604);
+  --color-orange-600: oklch(64.6% 0.222 41.116);
+  --color-amber-50: oklch(98.7% 0.022 95.277);
+  --color-amber-400: oklch(82.8% 0.189 84.429);
+  --color-amber-600: oklch(66.6% 0.179 58.318);
+  --color-yellow-50: oklch(98.7% 0.026 102.212);
+  --color-yellow-100: oklch(97.3% 0.071 103.193);
+  --color-yellow-400: oklch(85.2% 0.199 91.936);
+  --color-yellow-600: oklch(68.1% 0.162 75.834);
+  --color-green-100: oklch(96.2% 0.044 156.743);
+  --color-green-600: oklch(62.7% 0.194 149.214);
+  --color-green-700: oklch(52.7% 0.154 150.069);
+  --color-blue-100: oklch(93.2% 0.032 255.585);
+  --color-blue-500: oklch(62.3% 0.214 259.815);
+  --color-blue-600: oklch(54.6% 0.245 262.881);
+  --color-blue-700: oklch(48.8% 0.243 264.376);
+  --color-pink-100: oklch(94.8% 0.028 342.258);
+  --color-pink-600: oklch(59.2% 0.249 0.584);
+  --color-gray-50: oklch(98.5% 0.002 247.839);
+  --color-gray-200: oklch(92.8% 0.006 264.531);
+  --color-gray-500: oklch(55.1% 0.027 264.364);
+  --color-gray-600: oklch(44.6% 0.03 256.802);
+  --color-gray-700: oklch(37.3% 0.034 259.733);
+  --color-gray-900: oklch(21% 0.034 264.665);
+  --color-border-pink: #ffdad1;
+
+}
+.navbar {
+  --bs-navbar-color: oklch(55.1% 0.027 264.364);
+  --bs-navbar-hover-color: oklch(64.6% 0.222 41.116);
+  --bs-navbar-disabled-color: rgba(var(--bs-emphasis-color-rgb), 0.3);
+  --bs-navbar-active-color: oklch(64.6% 0.222 41.116);
+  --bs-navbar-toggler-border-color: none;
+  --bs-navbar-toggler-focus-width: none;
+}
+.navbar-toggler:hover .fa-bars {
+  color: oklch(64.6% 0.222 41.116);
+}
+.bg-body-tertiary {
+  --bs-bg-opacity: 1;
+  background-color: white !important;
+}
+.text-gray {
+  color: oklch(55.1% 0.027 264.364);
+}
+.orange-bg-color {
+  background-color: #fe4624;
+}
+.nav-item .nav-photo {
+  width: 35px;
+  height: 35px;
+  border: 2px solid oklch(83.7% 0.128 66.29);
+  border-radius: 50%;
+}
+.line {
+  border-color: oklch(95.4% 0.038 75.164) !important;
+}
+/* -------------------------- */
+.header {
+  width: 90%;
+  /* max-height: 100vh; */
+  overflow-y: auto;
+}
+.min-vh {
+  min-height: 50vh !important;
+}
+.left,
+.photo {
+  height: 100% !important;
+}
+/* ------------------------------- */
+.border {
+  border: var(--bs-border-width) var(--bs-border-style) var(--color-border-pink) !important;
+}
+.left {
+  height: 750px;
+}
+.review {
+  top: 2%;
+  left: 5%;
+}
+.text-gray {
+  color: var(--color-gray-500);
+}
+.details {
+  bottom: 5%;
+  left: 5%;
+  width: 90%;
+}
+.orange-icon-color {
+  color: #ff6900;
+}
+/* ----right-section-- */
+.bg-green-100 {
+  background-color: oklch(96.2% 0.044 156.743);
+}
+.bg-blue-100 {
+  background-color: oklch(93.2% 0.032 255.585);
+}
+.text-gray-p {
+  color: oklch(44.6% 0.03 256.802);
+}
+.cursor {
+  cursor: pointer;
+}
+.bg-orange-color {
+  background-color: oklch(95.4% 0.038 75.164);
+}
+.bg-orange-color:hover {
+  background-color: oklch(90.1% 0.076 70.697);
+}
+/* ------tabs------ */
+.tabs .nav {
+  --bs-nav-link-color: var(--color-gray-500);
+  --bs-nav-link-hover-color: var(--color-gray-700);
+}
+.tabs .nav-underline {
+  --bs-nav-underline-link-active-color: var(--color-orange-600);
+}
+/* ----------------- */
+.bg-pink {
+  background-color: #fff9ec;
+}
+.scroll {
+  max-height: 300px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+/* --------------- */
+.scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #ffdbd2 transparent;
+}
+.circle {
+  width: 30px;
+  height: 30px;
+}
+.bg-gray {
+  background-color: #f9fafb;
+}
+/* --------------alerts------- */
+.red-color{
+  color:  oklch(0.444 0.177 26.899);
+}
+.red-color-light{
+  color:  oklch(0.577 0.245 27.325);
+}
+.bg-dark-pink{
+  background-color: #FEF2F2;
+}
